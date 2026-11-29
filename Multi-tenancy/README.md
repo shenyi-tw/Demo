@@ -2,7 +2,11 @@
 
 本篇展示使用 k8s operator 部署 Multi-tenancy
 
-[影片demo](https://youtu.be/BpllOKYXWM4)
+- 多租戶環境的部署、設定與回收流程自動化
+- Application-level Observability
+- 透過 Cloudflare API 自動註冊 DNS
+- 整個 Tenant 具備完整的生命週期管理
+- [影片demo](https://youtu.be/BpllOKYXWM4)
 
 ```sh
 
